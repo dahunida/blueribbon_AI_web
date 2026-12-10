@@ -1,0 +1,10 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/charts/*.png
+outputs/saved_plans/*.json
+.DS_Store
+Thumbs.db
